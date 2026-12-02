@@ -2,7 +2,7 @@
 
 copyright:
   years: 2023, 2026
-lastupdated: "2026-11-04"
+lastupdated: "2026-12-02"
 
 keywords:
 
@@ -19,6 +19,23 @@ content-type: release-note
 
 Use these release notes to learn about the latest updates to the landing zone deployable architectures: Cloud foundation for VPC, VSI on VPC landing zone, and {{site.data.keyword.redhat_openshift_notm}} Container Platform on VPC landing zone. The entries are grouped by date.
 {: shortdesc}
+
+## December 2026
+{: #landing-zone-2026-12}
+
+### 02 December 2026
+{: #secure-infrastructure-vpc-dec-0226}
+{: release-note}
+
+New versions of the Cloud foundation for VPC deployable architectures are available
+:   New versions of the Cloud foundation for VPC deployable architectures are released in the {{site.data.keyword.cloud_notm}} [catalog](/catalog#deployable_architecture){: external}.
+
+    - Version 10.1.13 of the `Standard - Integrated setup with configurable services` variation is available.
+      - Updated the `scc-wp` deployable architecture version to remove the mandatory App Configuration dependency.
+      - Updated the deployable architecture versions showing in the customize flow to the latest.
+
+    - Version 10.1.13 of the `QuickStart - Basic and simple` variation is available.
+      - Updated the deployable architecture versions showing in the customize flow to the latest.
 
 ## November 2026
 {: #landing-zone-2026-11}
