@@ -2,7 +2,7 @@
 
 copyright:
   years: 2023, 2026
-lastupdated: "2026-12-02"
+lastupdated: "2026-12-10"
 
 keywords:
 
@@ -22,6 +22,17 @@ Use these release notes to learn about the latest updates to the landing zone de
 
 ## December 2026
 {: #landing-zone-2026-12}
+
+### 10 December 2026
+{: #secure-infrastructure-vpc-dec-1026}
+{: release-note}
+
+New versions of the Landing zone for containerized applications with OpenShift deployable architectures are available
+:   New versions of the Landing zone for containerized applications with OpenShift deployable architectures are released in the {{site.data.keyword.cloud_notm}} [catalog](/catalog#deployable_architecture){: external}.
+
+    - Version 4.1.8 of the `Standard - Integrated setup with configurable services` and `QuickStart - Basic and simple` variations are available.
+      - Updated the `scc-wp` deployable architecture version to remove the mandatory App Configuration dependency.
+      - Updated the deployable architecture versions showing in the customize flow to the latest.
 
 ### 02 December 2026
 {: #secure-infrastructure-vpc-dec-0226}
