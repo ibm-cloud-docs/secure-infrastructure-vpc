@@ -2,7 +2,7 @@
 
 copyright:
   years: 2023, 2026
-lastupdated: "2026-12-10"
+lastupdated: "2026-12-11"
 
 keywords:
 
@@ -23,8 +23,8 @@ Use these release notes to learn about the latest updates to the landing zone de
 ## December 2026
 {: #landing-zone-2026-12}
 
-### 10 December 2026
-{: #secure-infrastructure-vpc-dec-1026}
+### 11 December 2026
+{: #secure-infrastructure-vpc-dec-1126}
 {: release-note}
 
 New versions of the Landing zone for containerized applications with OpenShift deployable architectures are available
